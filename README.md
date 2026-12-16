@@ -1,12 +1,19 @@
 # dsh-projectless-session
 
+[![GitHub Release](https://img.shields.io/github/v/release/jarvisluk/dsh-projectless-session)](https://github.com/jarvisluk/dsh-projectless-session/releases/latest)
+[![npm version](https://img.shields.io/npm/v/dsh-projectless-session)](https://www.npmjs.com/package/dsh-projectless-session)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+> **DeepSeek Harness (`dsh`) plugin** for starting a **session without workspace** — every projectless session gets an isolated, **date-organized scratch directory** with no pre-existing Git repository or workspace required.
+
 [English](#english) | [简体中文](#简体中文)
 
 ## English
 
-A DeepSeek Harness Web/Desktop plugin that adds **Session without workspace**
-to the existing Workspace picker. Every session receives its own date-organized
-working directory:
+A **DeepSeek Harness** Web/Desktop **dsh plugin** that adds **Session without workspace**
+to the existing Workspace picker. Start coding or chatting with AI agents immediately
+without opening or creating a project folder first — every session receives its own
+isolated, **date-organized scratch directory**:
 
 ```text
 ~/Documents/DSH/YYYY-MM-DD/session-HH-mm-ss-random/
@@ -18,7 +25,7 @@ The plugin uses DSH's Cordis Host/Client extension APIs and does not modify
 DeepSeek Harness source. Its UI follows the DSH Language setting and includes
 complete English and Simplified Chinese dictionaries.
 
-### How it works
+### How Projectless Sessions Work
 
 DSH `0.2.x` disables its native blank-session composer when a Session has
 no registered Workspace. To retain the complete native composer—including
@@ -45,13 +52,13 @@ directory or Session history. Unused empty directories are removed only when
 they still match the plugin's date/session shape and contain no user files.
 Finder metadata such as `.DS_Store` does not keep the directory.
 
-### Compatibility
+### Compatibility & Requirements
 
 - DeepSeek Harness `0.2.0-rc.2` through `0.2.x` (tested with `0.2.1-rc.2`)
 - Node.js `22.19` or later
 - Local Web/Desktop profile
 
-### Install
+### Install the dsh Plugin
 
 From npm (recommended):
 
@@ -88,7 +95,7 @@ Restart a running `dsh web` process after installation. To uninstall:
 dsh plugin --profile web remove dsh-projectless-session
 ```
 
-### Behavior
+### Key Features & Behavior
 
 - Preserves every existing Workspace entry and DSH's native **Add workspace…**
   action.
@@ -111,7 +118,7 @@ dsh plugin --profile web remove dsh-projectless-session
 - Restores DSH's built-in priority `0` Workspace picker automatically when the
   plugin is removed.
 
-### Custom root directory
+### Custom Date-Organized Scratch Directory Root
 
 Override the plugin configuration in the Web profile's `cordis.patch.yml`:
 
@@ -121,7 +128,7 @@ Override the plugin configuration in the Web profile's `cordis.patch.yml`:
     root: /absolute/path/to/DSH
 ```
 
-### Development
+### Development & Testing
 
 ```bash
 npm ci
@@ -136,8 +143,8 @@ Workspaces, and rollback when Session creation fails.
 
 ## 简体中文
 
-这是一个 DeepSeek Harness Web/Desktop 插件，在现有工作区选择器中加入
-**无工作区会话**。每个会话都会获得一个按日期整理的独立工作目录：
+这是一个 **DeepSeek Harness**（`dsh`）Web/Desktop 插件（**dsh plugin**），在现有工作区选择器中加入
+**无工作区会话**（**Session without workspace**）。无需提前打开或新建项目仓库，即可直接发起会话——每个无工作区会话都会获得一个按日期整理的独立临时工作目录（**date-organized scratch directory**）：
 
 ```text
 ~/Documents/DSH/YYYY-MM-DD/session-HH-mm-ss-random/
@@ -148,7 +155,7 @@ Workspaces, and rollback when Session creation fails.
 插件使用 DSH 的 Cordis Host/Client 扩展接口，不修改 DeepSeek Harness
 源码。界面文案跟随 DSH Language 设置，完整支持英文和简体中文。
 
-### 工作方式
+### 无工作区会话工作方式
 
 在 DSH `0.2.x` 中，没有已注册 Workspace 的空白 Session 会禁用原生
 编辑器。为了完整保留 Agent 预设、命令与附件、访问模式、模型选择和发送
@@ -170,13 +177,13 @@ Workspaces, and rollback when Session creation fails.
 日期/会话目录形态、并且里面没有用户文件的空目录才会被删除。`.DS_Store`
 这类系统元数据不会阻止删除。
 
-### 兼容性
+### 兼容性与运行要求
 
 - DeepSeek Harness `0.2.0-rc.2` 至 `0.2.x`（已用 `0.2.1-rc.2` 验证）
 - Node.js `22.19` 或更高版本
 - 本机 Web/Desktop profile
 
-### 安装
+### 安装 DeepSeek Harness (dsh) 插件
 
 从 npm 安装（推荐）：
 
@@ -212,7 +219,7 @@ dsh plugin --profile web add /下载目录/dsh-projectless-session.tgz
 dsh plugin --profile web remove dsh-projectless-session
 ```
 
-### 行为
+### 核心特性与行为
 
 - 保留已有 Workspace 和 DSH 原生的**添加工作区…**入口。
 - 无工作区空白会话打开时，选择器的选中标记落在**无工作区会话**上，并隐藏
@@ -229,7 +236,7 @@ dsh plugin --profile web remove dsh-projectless-session
   插件会把它镜像到自身选择器的插槽中。
 - 卸载插件后，DSH 内置优先级 `0` 的 Workspace 选择器自动恢复。
 
-### 自定义根目录
+### 自定义按日期整理的临时工作目录根路径
 
 在 Web profile 的 `cordis.patch.yml` 中覆盖插件配置：
 
@@ -239,7 +246,7 @@ dsh plugin --profile web remove dsh-projectless-session
     root: /absolute/path/to/DSH
 ```
 
-### 开发
+### 开发与测试
 
 ```bash
 npm ci

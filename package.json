@@ -1,14 +1,21 @@
 {
   "name": "dsh-projectless-session",
   "version": "0.7.0",
-  "description": "DeepSeek Harness Web plugin for date-organized projectless sessions under Documents/DSH",
+  "description": "DeepSeek Harness (dsh) Web/Desktop plugin adding projectless sessions with isolated date-organized scratch directories under Documents/DSH — no pre-existing repo or workspace required.",
   "keywords": [
     "deepseek",
     "deepseek-harness",
     "dsh",
+    "dsh-plugin",
     "cordis",
     "plugin",
-    "projectless-session"
+    "projectless-session",
+    "session-without-workspace",
+    "scratch-directory",
+    "ai-agents",
+    "coding-agent",
+    "typescript",
+    "workspace"
   ],
   "author": "Jarvis Luk <lu_junrong@outlook.com>",
   "repository": {
