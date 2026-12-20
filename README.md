@@ -2,7 +2,7 @@
 
 [![GitHub Release](https://img.shields.io/github/v/release/jarvisluk/dsh-projectless-session)](https://github.com/jarvisluk/dsh-projectless-session/releases/latest)
 [![npm version](https://img.shields.io/npm/v/dsh-projectless-session)](https://www.npmjs.com/package/dsh-projectless-session)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MIT-NC (Non-Commercial)](https://img.shields.io/badge/License-MIT--NC%20(Non--Commercial)-blue.svg)](LICENSE)
 
 > **DeepSeek Harness (`dsh`) plugin** for starting a **session without workspace** — every projectless session gets an isolated, **date-organized scratch directory** with no pre-existing Git repository or workspace required.
 
@@ -260,4 +260,4 @@ Session 创建失败时的回滚。
 
 ## License
 
-[MIT](LICENSE)
+[MIT-NC (Non-Commercial)](LICENSE)
